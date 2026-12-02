@@ -1,3 +1,5 @@
+![Senih Demir, cybersecurity student at Collin College](profile-banner.webp)
+
 # Hi, I’m Senih Demir
 
 I’m a cybersecurity student at Collin College. I use this GitHub to document what I test, what I observe, and how I verify a fix.
