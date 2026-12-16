@@ -1,4 +1,4 @@
-![Senih Demir, cybersecurity student at Collin College](profile-banner.webp)
+![Senih Demir in white lettering over a surreal illustrated landscape](profile-banner.png)
 
 # Hi, I’m Senih Demir
 
