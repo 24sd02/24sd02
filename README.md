@@ -12,4 +12,6 @@ I’m a cybersecurity student at Collin College. I use this GitHub to document w
 
 - [Setting Up Windows Workstations](https://github.com/24sd02/Cybersecurity-Labs/tree/main/workstation-setup) · I resolved four osTicket tickets covering desktop setup, backup storage, Windows integrity checks, and Wazuh agent deployment.
 
-  
+## Other projects
+
+[The Gelato Cone](https://github.com/24sd02/Other-Projects#the-gelato-cone) · I built the first website for the family-owned ice cream shop where I used to work. I designed a searchable flavor menu, bought the domain, and launched [gelatocone.com](https://gelatocone.com/).
